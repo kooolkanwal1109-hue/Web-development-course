@@ -70,6 +70,11 @@ font-size: 13px;
 outline: 0;
 
 }
+    
+button:nth-child(4){
+font-size: 20px;
+background-color: #90f383;
+}
 
 button:nth-child(8){
 font-size: 20px;
