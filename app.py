@@ -1,0 +1,12 @@
+import turtle
+window = turtle.Screen()
+window.bgcolor("LimeGreen")
+pointer=turtle.Turtle()
+pointer.forward(100)
+pointer.left(120)
+pointer.forward(100)
+pointer.left(120)
+pointer.forward(100)
+pointer.left(120)
+pointer.forward(100)
+turtle.done()
